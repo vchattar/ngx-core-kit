@@ -1,0 +1,15 @@
+{
+  "name": "@vchattar/ngx-core-kit",
+  "version": "0.0.1",
+  "description": "Angular utility library (directives + utils + validation)",
+  "author": "Vaibhav Chattar",
+  "license": "MIT",
+  "peerDependencies": {
+    "@angular/common": "^20.3.0",
+    "@angular/core": "^20.3.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}
